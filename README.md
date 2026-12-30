@@ -3,7 +3,7 @@
 <!--
 ╔══════════════════════════════════════════════════════════════╗
 ║  PERSONALIZE THIS README                                      ║
-║  1. Replace YOUR_GITHUB_USERNAME with your actual GitHub ID.  ║
+║  1. Replace HariPrasath279 with your actual GitHub ID.  ║
 ║  2. Update the E-Move project link when its repo is ready.    ║
 ║  3. Add real social links, projects and achievements later.   ║
 ╚══════════════════════════════════════════════════════════════╝
@@ -21,8 +21,8 @@
 
 **An engineer in the making, a data scientist by ambition.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20code-00FF41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/YOUR_GITHUB_USERNAME)
-[![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=00FF41&label=PROFILE+SCANS)](https://github.com/YOUR_GITHUB_USERNAME)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20code-00FF41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/HariPrasath279)
+[![Profile Views](https://komarev.com/ghpvc/?username=HariPrasath279&style=for-the-badge&color=00FF41&label=PROFILE+SCANS)](https://github.com/HariPrasath279)
 
 </div>
 
@@ -162,17 +162,17 @@ As projects become available, I'll add their real repositories, demos, documenta
 
 ### 📡 Live profile statistics
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9&rank_icon=github" height="165" alt="GitHub statistics card"/>
+<img src="https://github-readme-stats.vercel.app/api?username=HariPrasath279&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9&rank_icon=github" height="165" alt="GitHub statistics card"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9&langs_count=8" height="165" alt="Most-used languages based on public repository code"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HariPrasath279&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9&langs_count=8" height="165" alt="Most-used languages based on public repository code"/>
 
 ### 🔥 Contribution streak
 
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=dark&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41" width="90%" alt="GitHub contribution streak statistics"/>
+<img src="https://streak-stats.demolab.com?user=HariPrasath279&theme=dark&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41" width="90%" alt="GitHub contribution streak statistics"/>
 
 ### 🌐 Contribution activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=HariPrasath279&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 
 </div>
 
@@ -222,8 +222,8 @@ Progress is built one experiment, one bug fix, and one lesson at a time. 🌱
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=00FF41&center=true&vCenter=true&width=550&lines=Ideas+are+the+starting+point.;Code+turns+ideas+into+experiments.;Let's+build+something+meaningful." alt="Animated closing message"/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-00FF41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/YOUR_GITHUB_USERNAME)
-[![Repositories](https://img.shields.io/badge/Explore-Repositories-111111?style=for-the-badge&logo=github)](https://github.com/YOUR_GITHUB_USERNAME?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-00FF41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/HariPrasath279)
+[![Repositories](https://img.shields.io/badge/Explore-Repositories-111111?style=for-the-badge&logo=github)](https://github.com/HariPrasath279?tab=repositories)
 
 **Interested in AI, Data Science, electronics, or collaborative projects?**
 
@@ -246,16 +246,3 @@ The future is still being written.
 
 </div>
 
----
-
-## 🛠️ Personalization checklist
-
-Before publishing, replace every instance of `YOUR_GITHUB_USERNAME` with your actual GitHub username—not your display name.
-
-1. Create a **public repository named exactly after your GitHub username**.
-2. Create a `README.md` file in that repository and paste this content.
-3. Replace the project placeholder with your actual E-Move repository URL once it exists.
-4. Add real social links, achievements, and additional projects when you have them.
-5. Preview the README on your GitHub profile and check that the external stats and animated SVGs load.
-
-**Important:** GitHub sanitizes HTML and doesn't support arbitrary JavaScript or custom CSS in README files. This design uses Markdown, compatible HTML, and externally hosted SVGs instead. The animation and statistics cards depend on third-party services.
