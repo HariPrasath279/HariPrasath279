@@ -139,7 +139,7 @@ These are technologies I'm learning, exploring, or developing experience with.
 
 > This is a project I'm exploring, not a claim of a completed or production-ready system.
 
-**Repository:** Add the actual project link here when the repository is published.
+**Repository:** Coming soon (in development)
 
 </details>
 
